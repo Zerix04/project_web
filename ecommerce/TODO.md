@@ -1,0 +1,11 @@
+- Add .border-blue class to public/css/style.css ✓
+- Edit views/customer/login.php: replace text-warning with text-blue ✓
+- Edit views/customer/register.php: replace text-warning with text-blue ✓
+- Edit views/customer/cart.php: replace text-warning with text-blue ✓
+- Edit views/customer/checkout.php: replace text-warning with text-blue ✓
+- Edit views/customer/orders.php: replace text-warning with text-blue ✓
+- Edit views/customer/review.php: replace text-warning with text-blue ✓
+- Edit views/customer/support.php: replace text-warning with text-blue and border-warning with border-blue ✓
+- Modify controllers/CustomerController.php: add $all_stmt = $this->product->readAll() in viewProducts ✓
+- Modify views/customer/products.php: change to display all products in one section ✓
+- Implement product carousel with next/prev buttons for simpler navigation ✓
